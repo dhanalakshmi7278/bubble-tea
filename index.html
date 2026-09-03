@@ -1,546 +1,704 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>dhanalakshmi | Portfolio</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
-    <link rel="stylesheet" href="index.css" />
-  </head>
-  <body>
-    <header class="header">
-      <div class="logo">PORTFOLIO</div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      <nav class="navbar">
-        <a href="#home">HOME</a>
+    <title>Dhanalakshmi S | Full Stack Developer</title>
 
-        <a href="#about">ABOUT</a>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        <a href="#education">EDUCATION</a>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-        <a href="#projects">PROJECTS</a>
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-        <a href="#contact">CONTACT</a>
-      </nav>
-    </header>
-    <!-- social media icons -->
-    <div class="socialmedia-icons">
-      <a href="#" title="Facebook">
-        <i class="fa-brands fa-facebook-f"></i>
-      </a>
-      <a href="#" title="X">
-        <i class="fa-brands fa-x-twitter"></i>
-      </a>
-      <a href="https://github.com/dhanalakshmi@7278-d" title="GitHub">
-        <i class="fa-brands fa-github"></i>
-      </a>
-      <a
-        href="https://www.linkedin.com/in/dhanoo-174b67381/"
-        title="LinkedIn"
-      >
-        <i class="fa-brands fa-linkedin-in"></i>
-      </a>
-    </div>
-    <div class="scroll-down">
-      <span> Scroll Down </span>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+</head>
 
-      <i class="fa-solid fa-arrow-down"></i>
-    </div>
-    <!-- home -->
-    <section id="home" class="home-section">
-      <!-- profile -->
-      <div class="profile-container">
-        <img
-          src="./dhanoo.jpg.jpeg"
-          alt="dhanoo Profile"
-          class="profile-image"
-        />
-      </div>
+<body>
 
-      <div class="selfintro-content">
-        <h1>HI, I'M DHANALAKSHMI S,</h1>
+<!-- ================= NAVBAR ================= -->
 
-        <h2>A FULL STACK DEVELOPER</h2>
+<header class="navbar">
 
-        <p>
-          I DESIGN AND DEVELOP MODERN, RESPONSIVE AND USER-FRIENDLY WEBSITES
-          WITH A FOCUS ON CLEAN UI AND PERFORMANCE.
-        </p>
-      </div>
+    <a href="#home" class="logo">
+        <span>D</span>S
+    </a>
 
-    </section>
+    <nav id="navMenu">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <!-- =========================================
-         ABOUT SECTION
-    ========================================== -->
+    <button class="menu-btn" id="menuBtn">
+        <i class="fa-solid fa-bars"></i>
+    </button>
 
-    <section id="about" class="about-content">
-      <!-- LEFT -->
+</header>
 
-      <div class="about-left">
-        <h1>I AM A WEB DEVELOPER</h1>
 
-        <p>
-          I'm a web developer with hands-on experience building responsive and
-          user-friendly websites. I focus on clean code, simple UI, and
-          constantly improving with every project I build.
+<main>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            <span></span> HELLO, I'M
         </p>
 
-        <!-- SKILLS -->
+        <h1>
+            DHANALAKSHMI
+            <strong>S</strong>
+        </h1>
 
-        <div class="skills-box">
-          <!-- TABS -->
+        <h2>
+            Full Stack <span>Developer</span>
+        </h2>
 
-          <div class="skill-tabs">
-            <button class="active">FRONT-END</button>
+        <p class="hero-text">
+            I build modern, responsive and user-friendly web applications
+            using clean code and creative ideas.
+        </p>
 
-            <button>BACK-END</button>
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">
+                View My Work
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
 
-            <button>TOOLS</button>
-          </div>
+            <a href="#contact" class="secondary-btn">
+                Let's Talk
+            </a>
+        </div>
 
-          <!-- HTML -->
+        <div class="social-links">
 
-          <div class="skill-row">
-            <span class="percentage"> 90% </span>
+            <a href="#" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
 
-            <div class="progress">
-              <div class="progress-fill" style="width: 90%"></div>
+            <a href="#" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" aria-label="Twitter">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-image-area">
+
+        <div class="image-number">01</div>
+
+        <!-- Straight photo - NO blue frame -->
+        <img src="dhanoo.jpg.jpeg"
+             alt="Dhanalakshmi S"
+             class="hero-image">
+
+        <div class="image-label">
+            FULL STACK<br>
+            DEVELOPER
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="section about" id="about">
+
+    <div class="section-heading">
+
+        <span>01 / ABOUT</span>
+
+        <h2>
+            Turning ideas into
+            <em>digital experiences.</em>
+        </h2>
+
+    </div>
+
+
+    <div class="about-grid">
+
+        <div class="about-image">
+
+            <img src="dhano2.jpg"
+                 alt="Dhanalakshmi">
+
+        </div>
+
+
+        <div class="about-content">
+
+            <p class="intro">
+                I'm a Full Stack Developer who enjoys creating websites
+                that are simple, useful and visually engaging.
+            </p>
+
+            <p>
+                My journey includes Python Full Stack Development training
+                and hands-on web development projects. I enjoy learning
+                new technologies and turning ideas into working applications.
+            </p>
+
+            <div class="about-info">
+
+                <div>
+                    <span>Name</span>
+                    <strong>Dhanalakshmi S</strong>
+                </div>
+
+                <div>
+                    <span>Role</span>
+                    <strong>Full Stack Developer</strong>
+                </div>
+
+                <div>
+                    <span>Focus</span>
+                    <strong>Web Development</strong>
+                </div>
+
+                <div>
+                    <span>Location</span>
+                    <strong>Tamil Nadu, India</strong>
+                </div>
+
             </div>
 
-            <span class="skill-name"> HTML </span>
-          </div>
+        </div>
 
-          <!-- CSS -->
+    </div>
 
-          <div class="skill-row">
-            <span class="percentage"> 85% </span>
+</section>
 
-            <div class="progress">
-              <div class="progress-fill" style="width: 85%"></div>
+
+<!-- ================= EDUCATION ================= -->
+
+<section class="section education" id="education">
+
+    <div class="section-heading">
+
+        <span>02 / JOURNEY</span>
+
+        <h2>
+            Education &
+            <em>Experience</em>
+        </h2>
+
+    </div>
+
+
+    <div class="timeline">
+
+        <!-- ITEM 1 -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                2025 — NOW
             </div>
 
-            <span class="skill-name"> CSS </span>
-          </div>
+            <div class="timeline-dot"></div>
 
-          <!-- JAVASCRIPT -->
+            <div class="timeline-content">
 
-          <div class="skill-row">
-            <span class="percentage"> 80% </span>
+                <span class="tag">EXPERIENCE</span>
 
-            <div class="progress">
-              <div class="progress-fill" style="width: 80%"></div>
+                <h3>Full Stack Developer Trainee</h3>
+
+                <h4>Python Full Stack Development</h4>
+
+                <p>
+                    Learning and developing applications using
+                    front-end and back-end technologies with practical
+                    project experience.
+                </p>
+
             </div>
 
-            <span class="skill-name"> JavaScript </span>
-          </div>
+        </div>
 
-          <!-- BOOTSTRAP -->
 
-          <div class="skill-row">
-            <span class="percentage"> % 90%</span>
+        <!-- ITEM 2 -->
 
-            <div class="progress">
-              <div class="progress-fill" style="width: 90%"></div>
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                2026
             </div>
 
-            <span class="skill-name"> Bootstrap </span>
-          </div>
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+
+                <span class="tag">PROJECT EXPERIENCE</span>
+
+                <h3>Web Development Projects</h3>
+
+                <h4>HTML • CSS • JavaScript</h4>
+
+                <p>
+                    Built responsive web projects including cafe,
+                    bubble tea, weekly outing and weather applications.
+                </p>
+
+            </div>
+
         </div>
 
-        <!-- DOWNLOAD CV -->
 
-        <a href="" class="download-cv" download>
-          <i class="fa-solid fa-download"></i>
+        <!-- ITEM 3 -->
 
-          DOWNLOAD CV
-        </a>
-      </div>
+        <div class="timeline-item">
 
-      <!-- RIGHT PROFILE -->
+            <div class="timeline-year">
+                EDUCATION
+            </div>
 
-      <div class="about-image">
-        <div class="about-bg"></div>
+            <div class="timeline-dot"></div>
 
-        <img
-          src="./dhano2.jpg"
-          alt="Kaviya Profile"
-          class="about-profile"
-        />
-      </div>
-    </section>
+            <div class="timeline-content">
 
-    <!-- =========================================
-         EDUCATION & EXPERIENCE
-    ========================================== -->
+                <span class="tag">B.TECH</span>
 
-    <section id="education" class="education-content">
-      <!-- =====================================
-             EXPERIENCE
-        ====================================== -->
+                <h3>Information Technology</h3>
 
-      <div class="experience-section">
-        <div class="experience-line">
-          <!-- EXPERIENCE 1 -->
+                <h4>Thiruvalluvar College of Engineering and Technology</h4>
 
-          <div class="experience-item">
-            <span class="date"> 2025 - NOW </span>
+                <p>
+                    Studied Information Technology with an interest in
+                    software and web development.
+                </p>
 
-            <h2>Full Stack Developer Trainee</h2>
+            </div>
 
-            <h3>Python Full Stack Development</h3>
-
-            <p>
-              Learning and building projects using HTML, CSS, Java, SQL and web
-              technologies. Developing responsive websites and practicing
-              real-world programming.
-            </p>
-          </div>
-
-          <!-- EXPERIENCE 2
-          <div class="experience-item">
-            <span class="date">2021 </span>
-
-            <h2>Digital Marketing Intern</h2>
-
-            <h3>Infinite Loop</h3>
-
-            <p>
-              Currently gaining practical experience in digital marketing, ,
-              social media marketing, content creation, keyword research and
-              online marketing strategies.
-            </p>
-          </div> -->
-
-          <!-- EXPERIENCE 3
-          <div class="experience-item">
-            <span class="date"> 2026 </span>
-
-            <h2>FloraSense Project</h2>
-
-            <h3>Academic Project</h3>
-
-            <p>
-              Developed a plant and leaf recognition system using machine
-              learning, computer vision and deep learning techniques.
-            </p>
-          </div> -->
-
-          <!-- EXPERIENCE 3 -->
-
-          <div class="experience-item">
-            <span class="date"> 2026 </span>
-
-            <h2>Web Development Projects</h2>
-
-            <h3>Personal Projects</h3>
-
-            <p>
-              Developed projects including Coffee Cafe,Bubble Tea Shop Website and WeekOut
-              using modern web development techniques.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- CENTER TITLE -->
-
-      <div class="experience-title">EXPERIENCE</div>
-
-      <!-- =====================================
-             EDUCATION
-        ====================================== -->
-
-      <div class="education-section">
-        <div class="education-line">
-          <!-- SCHOOL -->
-
-          <div class="education-item">
-            <span class="date"> SCHOOL </span>
-
-            <h2>Higher Secondary Education</h2>
-
-            <h3>sannathi Higher Secondary School</h3>
-
-            <p>
-              Completed school education with an interest in computer science
-              and technology.
-            </p>
-          </div>
-
-          <!-- DIPLOMA --
-
-           <div class="education-item">
-            <span class="date"> DIPLOMA </span>
-
-            <h2>Diploma in Computer Science Engineering</h2>
-
-            <h3>Thyagaraja Polytechnic College</h3>
-
-            <p>
-              Completed Diploma in Computer Science Engineering with strong
-              knowledge of programming and computer fundamentals.
-            </p>
-          </div> -->
-
-          <!-- B.E -->
-
-          <div class="education-item">
-            <span class="date"> B.TECH </span>
-
-            <h2>information Technology</h2>
-
-            <h3>Thiruvalluvar collage of engineering and Technology</h3>
-
-            <p>
-              Completed B.TECH in information Technology  with a focus on
-              software development, programming and computer technologies.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================
-         PROJECTS
-    ========================================== -->
-
-    <section id="projects" class="projects-section">
-      <div class="projects-grid">
-        <!-- =================================
-                 PROJECT 01 - FLORASENSE
-            ================================== -->
-
-        <!-- <div class="project">
-          <div class="project-card">
-            <h2>
-              <span> 01 PROJECT </span>
-
-              FLORASENSE
-            </h2>
-
-            <h3>› Project Description</h3>
-
-            <p>
-              FloraSense is a plant and leaf recognition application that
-              identifies plants using machine learning and computer vision
-              techniques.
-            </p>
-
-            <h3>› Technologies</h3>
-
-            <p>html,css,javascript,Python</p>
-          </div>
-
-          <div class="project-img">
-            <img src="assets/florasense.jpg" alt="FloraSense Project" />
-          </div>
-        </div> -->
-
-        <!-- =================================
-                 PROJECT 02 - MANNVASAM
-            ================================== -->
-
-        <div class="project">
-          <div class="project-card">
-            <h2>
-              <span> 01 PROJECT </span>
-
-              COFFEE-CAFE
-            </h2>
-
-            <h3>› Project Description</h3>
-
-            <p>
-              coffee cafe is a web project designed with a clean and user-friendly
-              interface. The project focuses on responsive design, attractive UI
-              and simple navigation.
-            </p>
-
-            <h3>› Technologies</h3>
-
-            <p>HTML, CSS, JavaScript</p>
-          </div>
-
-          <div class="project-img">
-            <img src="coffee-cafe.jpg" alt="coffee-cafe Project" />
-          </div>
         </div>
 
-        <!-- =================================
-                 PROJECT 02 - bubble tea
-            ================================== -->
 
-        <div class="project reverse">
-          <div class="project-card">
-            <h2>
-              <span> 02 PROJECT </span>
+        <!-- ITEM 4 -->
 
-              BUBBLE TEA
-            </h2>
+        <div class="timeline-item">
 
-            <h3>› Project Description</h3>
+            <div class="timeline-year">
+                SCHOOL
+            </div>
 
-            <p>
-              A responsive e-commerce website inspired by Bubble tea. The project
-              contains navigation, home, about, product
-              sections and responsive layouts.
-            </p>
+            <div class="timeline-dot"></div>
 
-            <h3>› Technologies</h3>
+            <div class="timeline-content">
 
-            <p>HTML5, CSS3, Responsive Design</p>
-          </div>
+                <span class="tag">HIGHER SECONDARY</span>
 
-          <div class="project-img">
-            <img src="bubble tea.jpg" alt="bubble tea" />
-          </div>
+                <h3>Sannathi Higher Secondary School</h3>
+
+                <p>
+                    Completed higher secondary education.
+                </p>
+
+            </div>
+
         </div>
 
-        <!-- =================================
-                 PROJECT 04 - WEEKOUT
-            ================================== -->
+    </div>
 
-        <div class="project reverse">
-          <div class="project-card">
-            <h2>
-              <span> 03 PROJECT </span>
+</section>
 
-              WEEKOUT
-            </h2>
 
-            <h3>› Project Description</h3>
+<!-- ================= SKILLS ================= -->
 
-            <p>
-              WeekOut helps users plan weekend outings such as movies,
-              restaurants, temples and other places. The project focuses on an
-              easy-to-use interface.
-            </p>
+<section class="section skills-section" id="skills">
 
-            <h3>› Technologies</h3>
+    <div class="section-heading">
 
-            <p>HTML, CSS, JavaScript</p>
-          </div>
+        <span>03 / SKILLS</span>
 
-          <div class="project-img">
-            <img src="image.jpg" alt="image Project" />
-          </div>
+        <h2>
+            Tools I use to
+            <em>build things.</em>
+        </h2>
+
+    </div>
+
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <div class="skill-icon">
+                <i class="fa-brands fa-html5"></i>
+            </div>
+            <h3>HTML5</h3>
+            <p>Semantic & structured web pages</p>
         </div>
 
-        <!-- =================================
-                 PROJECT 04 - WEATHER APP
-            ================================== -->
 
-        <div class="project">
-          <div class="project-card">
-            <h2>
-              <span> 05 PROJECT </span>
-
-              WEATHER APP
-            </h2>
-
-            <h3>› Project Description</h3>
-
-            <p>
-              A weather application that allows users to search for a location
-              and view weather information through a simple interface.
-            </p>
-
-            <h3>› Technologies</h3>
-
-            <p>HTML, CSS, JavaScript, API</p>
-          </div>
-
-          <div class="project-img">
-            <img src="weather.jpg" alt="Weather App" />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================
-         CONTACT
-    ========================================== -->
-
-    <section id="contact" class="contact-content">
-      <!-- LEFT SIDE -->
-
-      <div class="contact-info">
-        <h1>CONTACT WITH ME</h1>
-
-        <!-- EMAIL -->
-
-        <div class="contact-item">
-          <div class="contact-icon">
-            <i class="fa-regular fa-envelope"></i>
-          </div>
-
-          <div>
-            <span> EMAIL </span>
-
-            <p>dhanoo123@gmail.com</p>
-          </div>
+        <div class="skill-card">
+            <div class="skill-icon">
+                <i class="fa-brands fa-css3-alt"></i>
+            </div>
+            <h3>CSS3</h3>
+            <p>Responsive & modern interfaces</p>
         </div>
 
-        <!-- PHONE -->
 
-        <div class="contact-item">
-          <div class="contact-icon">
-            <i class="fa-solid fa-phone"></i>
-          </div>
-
-          <div>
-            <span> PHONE </span>
-
-            <p>+91 9025083544</p>
-          </div>
+        <div class="skill-card">
+            <div class="skill-icon">
+                <i class="fa-brands fa-js"></i>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Interactive web experiences</p>
         </div>
 
-        <!-- LOCATION -->
 
-        <div class="contact-item">
-          <div class="contact-icon">
-            <i class="fa-solid fa-location-dot"></i>
-          </div>
-
-          <div>
-            <span> LOCATION </span>
-
-            <p>thiruvanamalai, Tamil Nadu, India</p>
-          </div>
+        <div class="skill-card">
+            <div class="skill-icon">
+                <i class="fa-brands fa-python"></i>
+            </div>
+            <h3>Python</h3>
+            <p>Application & backend development</p>
         </div>
-      </div>
 
-      <!-- RIGHT SIDE -->
 
-      <div class="contact-form-section">
-        <form class="contact-form">
-          <input type="email" placeholder="Email" required />
+        <div class="skill-card">
+            <div class="skill-icon">
+                <i class="fa-solid fa-database"></i>
+            </div>
+            <h3>SQL</h3>
+            <p>Database management</p>
+        </div>
 
-          <input type="text" placeholder="Name" required />
 
-          <textarea placeholder="Message" required></textarea>
+        <div class="skill-card">
+            <div class="skill-icon">
+                <i class="fa-brands fa-bootstrap"></i>
+            </div>
+            <h3>Bootstrap</h3>
+            <p>Responsive UI development</p>
+        </div>
 
-          <button type="submit">Send</button>
-        </form>
-      </div>
-    </section>
+    </div>
 
-    <!-- =========================================
-         FOOTER
-    ========================================== -->
+</section>
 
-    <footer class="footer">
-      <p>© 2026 Kaviya. All Rights Reserved.</p>
 
-      <a href="#home">
+<!-- ================= PROJECTS ================= -->
+
+<section class="section projects" id="projects">
+
+    <div class="section-heading project-heading">
+
+        <span>04 / PROJECTS</span>
+
+        <h2>
+            Selected
+            <em>work.</em>
+        </h2>
+
+    </div>
+
+
+    <div class="projects-grid">
+
+
+        <!-- PROJECT 1 -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+
+                <img src="coffee-cafe.jpg"
+                     alt="Coffee Cafe Project">
+
+                <span class="project-number">01</span>
+
+            </div>
+
+            <div class="project-info">
+
+                <div>
+                    <span class="project-type">WEB PROJECT</span>
+
+                    <h3>Coffee Cafe</h3>
+                </div>
+
+                <p>
+                    A cafe website designed with a clean interface
+                    to showcase coffee products and cafe information.
+                </p>
+
+                <div class="tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    View Project
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 2 -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+
+                <img src="bubble tea.jpg"
+                     alt="Bubble Tea Project">
+
+                <span class="project-number">02</span>
+
+            </div>
+
+            <div class="project-info">
+
+                <div>
+                    <span class="project-type">WEB PROJECT</span>
+
+                    <h3>Bubble Tea</h3>
+                </div>
+
+                <p>
+                    A responsive bubble tea website with a modern
+                    product-focused layout and clean visual design.
+                </p>
+
+                <div class="tech">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>Responsive</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    View Project
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 3 -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+
+                <img src="image.jpg"
+                     alt="WeekOut Project">
+
+                <span class="project-number">03</span>
+
+            </div>
+
+            <div class="project-info">
+
+                <div>
+                    <span class="project-type">WEB PROJECT</span>
+
+                    <h3>WeekOut</h3>
+                </div>
+
+                <p>
+                    A web project created to provide an engaging and
+                    simple experience for planning weekly outings.
+                </p>
+
+                <div class="tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    View Project
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 4 -->
+
+        <article class="project-card">
+
+            <div class="project-image">
+
+                <img src="weather.jpg"
+                     alt="Weather App Project">
+
+                <span class="project-number">04</span>
+
+            </div>
+
+            <div class="project-info">
+
+                <div>
+                    <span class="project-type">WEB APPLICATION</span>
+
+                    <h3>Weather App</h3>
+                </div>
+
+                <p>
+                    A weather application using an API to display
+                    weather information through a simple interface.
+                </p>
+
+                <div class="tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>API</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    View Project
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-left">
+
+        <span>05 / CONTACT</span>
+
+        <h2>
+            Let's build
+            <em>something.</em>
+        </h2>
+
+        <p>
+            Have a project idea or want to connect?
+            Send me a message.
+        </p>
+
+        <div class="contact-details">
+
+            <div class="contact-detail">
+                <i class="fa-regular fa-envelope"></i>
+
+                <div>
+                    <small>EMAIL</small>
+                    <strong>your-email@example.com</strong>
+                </div>
+            </div>
+
+
+            <div class="contact-detail">
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+                    <small>LOCATION</small>
+                    <strong>Tamil Nadu, India</strong>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <form class="contact-form" id="contactForm">
+
+        <div class="input-row">
+
+            <div class="input-box">
+                <label>Your Name</label>
+                <input type="text" id="name" required>
+            </div>
+
+            <div class="input-box">
+                <label>Your Email</label>
+                <input type="email" id="email" required>
+            </div>
+
+        </div>
+
+
+        <div class="input-box">
+
+            <label>Your Message</label>
+
+            <textarea id="message"
+                      rows="6"
+                      required></textarea>
+
+        </div>
+
+
+        <button type="submit" class="send-btn">
+            Send Message
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <p id="formMessage"></p>
+
+    </form>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+        D<span>S</span>
+    </div>
+
+    <p>
+        © 2026 Dhanalakshmi S. All Rights Reserved.
+    </p>
+
+    <a href="#home" class="top-btn">
         <i class="fa-solid fa-arrow-up"></i>
+    </a>
 
-        Back to Top
-      </a>
-    </footer>
-  </body>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
 </html>
